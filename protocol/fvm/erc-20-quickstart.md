@@ -23,7 +23,7 @@ It takes about 20 minutes, and it uses test FIL only, so it costs nothing.
 1. In MetaMask, copy your address.
 
    ![Copy your address to your clipboard.](../../.gitbook/assets/smart-contracts-fundamentals-erc-20-quickstart-faucet-get-address.webp)
-2. Go to the [Chainsafe faucet](https://faucet.calibnet.chainsafe-fil.io), paste your address and click **Send Funds**.
+2. Go to the [Forest Explorer faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet), paste your address and click **Send Funds**.
 3. The faucet shows a transaction ID. To follow it, paste it into a [Calibration block explorer](../networks/calibration.md#block-explorers). After a couple of minutes, `tFIL` arrives in your wallet.
 
 ## Create the contract
