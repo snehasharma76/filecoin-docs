@@ -62,7 +62,7 @@ For archival storage, add disk for a ready-to-download copy of client data.
 * **Sealing:** FIL for the pledge on every sector, plus a buffer for gas and daily fees until rewards arrive. See [How storage providers earn](how-storage-providers-earn.md).
 * **Hardware and hosting:** your largest cost on every path.
 
-On the Calibration Testnet, FIL is free from a [faucet](https://faucet.calibnet.chainsafe-fil.io/funds.html).
+On the Calibration Testnet, FIL is free from a [faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet).
 
 ## Next steps
 

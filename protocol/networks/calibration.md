@@ -46,8 +46,7 @@ curl -X POST -H "Content-Type: application/json" \
 
 Test FIL (`tFIL`) has no value. Get it from a faucet:
 
-* [Chainsafe faucet](https://faucet.calibnet.chainsafe-fil.io)
-* [Zondax faucet](https://beryx.zondax.ch/faucet/)
+* [Zondax faucet](https://beryx.io/faucet)
 * [Forest Explorer faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet)
 * [USDFC faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet_usdfc), for test USDFC
 
